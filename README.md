@@ -1,45 +1,45 @@
-![Ventirey AI — безлимитные модели, сканирование сайтов и приложений, Clearnet, I2P, Tor, Mythos 5.1 и 5.2](ventirey-banner.jpg)
+![Ventirey AI — unlimited models, website and app scanning, Clearnet, I2P, Tor, Mythos 5.1 and 5.2](ventirey-banner.jpg)
 
 # Ventirey AI
 
-**AI-платформа в Telegram: модели для общения, программирования и ролевых сценариев, исследования, сканирование сайтов и приложений, а также API для OpenCode.**
+**An AI platform in Telegram: models for conversation, coding and roleplay, research, website and app scanning, and APIs for OpenCode.**
 
-## [Открыть Ventirey AI в Telegram](https://t.me/ventireybot)
+## [Launch Ventirey AI in Telegram](https://t.me/ventireybot)
 
-[Сайт](https://ventirey.club) · [Telegram-бот](https://t.me/ventireybot) · [Поддержка](https://t.me/ventireysuppbot) · [Условия](https://ventirey.club/terms)
+[Website](https://ventirey.club) · [Telegram Bot](https://t.me/ventireybot) · [Support](https://t.me/ventireysuppbot) · [Terms](https://ventirey.club/terms)
 
-> Этот репозиторий — витрина продукта. Исходный код бота и production-инфраструктура являются закрытыми и здесь не публикуются.
+> This repository is a product showcase. The bot's source code and production infrastructure are private and are not published here.
 
-## Возможности
+## Features
 
-- **AI-чат:** 17 моделей в приложении, потоковые ответы и сохранение контекста диалога.
-- **Roleplay:** отдельные Qwen4 и Gemma Roleplay-профили для сюжетов, персонажей и интерактивных историй.
-- **Web Search и Deep Research:** поиск и исследования с источниками.
-- **Работа с файлами:** PDF, DOCX, текст и код.
-- **Проекты:** сохранённые диалоги и история в Telegram и веб-версии.
-- **Website Scan:** сканирование сайтов в **Clearnet, I2P и Tor**.
-- **App Scan:** сканирование приложений.
-- **Developer API:** OpenAI-совместимый API, streaming, tools и полный контекст сообщений.
-- **OpenCode:** отдельные готовые конфигурации для стандартного и Mythos API.
+- **AI Chat:** 17 models in the application, streaming responses and preserved conversation context.
+- **Roleplay:** dedicated Qwen4 and Gemma Roleplay profiles for stories, characters and interactive narratives.
+- **Web Search and Deep Research:** search and research with sources.
+- **File Workflows:** PDF, DOCX, text and code.
+- **Projects:** saved conversations and history in Telegram and the web version.
+- **Website Scan:** website scanning across **Clearnet, I2P and Tor**.
+- **App Scan:** application scanning.
+- **Developer API:** OpenAI-compatible API with streaming, tools and full message context.
+- **OpenCode:** separate ready-to-use configurations for the standard and Mythos APIs.
 
-Сканирование сайтов и приложений является отдельной услугой. Актуальная стоимость сканирования отображается в боте перед оплатой.
+Website and app scanning is a separate service. The current scanning price is displayed in the bot before payment.
 
-## Тарифы
+## Pricing
 
-| Тариф | Цена | Что включено |
+| Plan | Price | Included |
 |---|---:|---|
-| **Бесплатный старт** | **$0** | Ventirey Model и 3 бесплатных ответа после входа |
-| **Ventirey AI PRO** | **$79 / 30 дней** | Все 17 моделей в приложении, безлимитный чат, файлы, Web Search, Deep Research и проекты |
-| **Unlimited Models API Key** | **$489, один платёж** | Все 17 моделей через стандартный API, отдельный ключ и конфигурация OpenCode; PRO не входит |
-| **Claude CVP · Defense Access Mythos API** | **$989 / 30 дней** | Все 19 API-моделей, включая Mythos 5.1 и 5.2, отдельный Mythos-ключ и конфигурация OpenCode |
+| **Free Start** | **$0** | Ventirey Model and 3 free responses after sign-in |
+| **Ventirey AI PRO** | **$79 / 30 days** | All 17 application models, unlimited chat, files, Web Search, Deep Research and projects |
+| **Unlimited Models API Key** | **$489, one-time payment** | All 17 models through the standard API, a separate key and an OpenCode configuration; PRO is not included |
+| **Claude CVP · Defense Access Mythos API** | **$989 / 30 days** | All 19 API models, including Mythos 5.1 and 5.2, a separate Mythos key and an OpenCode configuration |
 
-Автоматического продления нет. Доступны оплата Telegram Stars и криптовалютой через CoinsPay; точная сумма в выбранном способе оплаты показывается до подтверждения платежа.
+There is no automatic renewal. Payment is available with Telegram Stars and cryptocurrency through CoinsPay; the exact amount for the selected payment method is shown before payment confirmation.
 
-## Все доступные модели
+## All Available Models
 
-### 17 моделей — PRO и Unlimited Models API Key
+### 17 models — PRO and Unlimited Models API Key
 
-1. **Ventirey Model** — доступна с бесплатным стартом; также входит в PRO и стандартный API.
+1. **Ventirey Model** — available with the Free Start; also included in PRO and the standard API.
 2. **Claude Opus 4.8 Uncensored**
 3. **Abliterated Large**
 4. **Abliterated Large v2**
@@ -57,27 +57,17 @@
 16. **Gemma 4 31B Abliterated**
 17. **Gemma 4 26B A4B Abliterated Roleplay**
 
-### Ещё 2 модели — только Mythos API
+### 2 additional models — Mythos API only
 
 18. **Claude CVP · Defense Access Mythos 5.1**
 19. **Claude CVP · Defense Access Mythos 5.2**
 
-Mythos API включает весь список из 17 стандартных API-моделей и обе закрытые Mythos-модели.
+Mythos API includes all 17 standard API models and both private Mythos models.
 
-## Как начать
+## Getting Started
 
-1. Откройте [@ventireybot](https://t.me/ventireybot).
-2. Запустите Mini App и попробуйте Ventirey Model.
-3. Выберите PRO, стандартный API, Mythos API или отдельное сканирование в соответствующем разделе.
-
-## English
-
-**Ventirey AI is a Telegram AI workspace** with 17 application models, dedicated roleplay profiles, research, file workflows, website scanning across **Clearnet, I2P and Tor**, app scanning, and OpenAI-compatible APIs for OpenCode.
-
-- **PRO:** $79 for 30 days — all 17 application models.
-- **Standard API:** $489 one-time — all 17 API models.
-- **Mythos API:** $989 for 30 days — all 19 models, including Mythos 5.1 and 5.2.
-
-The complete model list and plan details are available above. This repository is a product showcase; the bot's source code is private.
+1. Open [@ventireybot](https://t.me/ventireybot).
+2. Launch the Mini App and try Ventirey Model.
+3. Choose PRO, the standard API, Mythos API or a separate scan in the corresponding section.
 
 **[Launch @ventireybot](https://t.me/ventireybot)** · [Website](https://ventirey.club) · [Support](https://t.me/ventireysuppbot)
