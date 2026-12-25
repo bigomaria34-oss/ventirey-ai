@@ -22,7 +22,7 @@
 - **Developer API:** OpenAI-compatible API with streaming, tools and full message context.
 - **OpenCode:** separate ready-to-use configurations for the standard and Mythos APIs.
 
-Website and app scanning is a separate service. The current scanning price is displayed in the bot before payment.
+Website and app scanning is a separate service. Each Website Scan or App Scan costs **$35 per scan** and does not require a PRO subscription.
 
 ## Pricing
 
@@ -34,6 +34,15 @@ Website and app scanning is a separate service. The current scanning price is di
 | **Claude CVP · Defense Access Mythos API** | **$989 / 30 days** | All 19 API models, including Mythos 5.1 and 5.2, a separate Mythos key and an OpenCode configuration |
 
 There is no automatic renewal. Payment is available with Telegram Stars and cryptocurrency through CoinsPay; the exact amount for the selected payment method is shown before payment confirmation.
+
+### Scan Pricing
+
+| Service | Price | Included |
+|---|---:|---|
+| **Website Scan** | **$35 per scan** | One full-spectrum website security assessment across Clearnet, Tor onion and I2P networks, with an evidence-led, severity-ranked report |
+| **App Scan** | **$35 per scan** | One full-spectrum mobile or desktop application assessment, including static, dynamic and behavioral analysis with an exploit-led report |
+
+Each scan uses one scan credit. Scan credits are purchased separately and do not require PRO. Website Scan and App Scan can be paid with Telegram Stars or cryptocurrency through CoinsPay; the exact amount is shown before payment confirmation.
 
 ## All Available Models
 
